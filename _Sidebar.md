@@ -3,7 +3,7 @@
 **Specifikacija softverskih zahtjeva za Softver za upravljanje recikliranjem i kapacitetima u gradu**
 
 
-##[1. Uvod](https://github.com/lluk22/lluk22/wiki/ZADA%C4%86A-1#1-uvod)
+## [1. Uvod](https://github.com/lluk22/lluk22/wiki/ZADA%C4%86A-1#1-uvod)
 #### [1.1.Svrha](https://github.com/lluk22/lluk22/wiki/ZADA%C4%86A-1#11svrha)
 #### [1.2.Opseg](https://github.com/lluk22/lluk22/wiki/ZADA%C4%86A-1#12opseg)
 #### [1.3.Definicije, akronimi i skraćenice](https://github.com/lluk22/lluk22/wiki/ZADA%C4%86A-1#13definicije-akronimi-i-skra%C4%87enice)
