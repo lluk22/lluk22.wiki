@@ -32,16 +32,16 @@ Tokom rada centra za recikliranje, zaposlenici koriste sustav koji evidentira do
 
 S obzirom na izazove prikazane u dokumentu, kao i na zahtjeve vlasnika reciklažnih centara, predlaže se softversko rješenje pod nazivom EnviroTrack. Ovaj softver bi riješio svaki problem koji je spomenut u dokumentu, uz dodatne nadogradnje. EnviroTrack će omogućiti lakše praćenje učinkovitosti i donošenje informiranih odluka, a radnicima će pružiti jednostavan pristup informacijama o recikliranim materijalima. Također će radi poboljšane učinkovitosti i upravljanja kapacitetom, prikazivati statističke informacije o kupljenim materijalima te stanju na skladištu. Prema zahtjevu vlasnika, implementirat će se mogućnost evidentiranja stanja u skladištu, sukladno informacijama iz Tablice 1. 
 
-
-![image](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/347267e8-0883-45a5-a2d9-cc18a473ea41)
+[![image](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/08d8f858-0b2c-43e6-975c-398a9b3f02a3)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/08d8f858-0b2c-43e6-975c-398a9b3f02a3)
 Tablica 1. Kritična stanja zaliha u odnosu na kapacitet skladišta
 
 Sustav će nadzirati pad/rast količine materijala, i u slučaju da količina materijala padne ispod navedenog postotka kapaciteta, sustav će to smatrati kritičnim stanjem zaliha te će tu informaciju proslijediti korisniku u obliku obavijesti. Na taj način, sustav omogućuje optimalno iskorištavanje kapaciteta skladišta, osiguravajući istovremeno operativno stanje skladišta i njegovu funkcionalnost. Također, sustav će osigurati generiranje izvještaja koji će korisnicima omogućiti jasno praćenje cijena recikliranih materijala, olakšavajući time praćenje procesa recikliranja. Nadalje, sustav će omogućiti i prikazivanje te ažuriranje cijena recikliranih materijala, kao što je prikazano u Tablici 2 koja se nalazi u privitku.
 
 Na ovaj način, sustav će ubrzati i olakšati praćenje recikliranja i evidenciju skladišta. Pružit će vlasnicima reciklažnih dvorišta povratne informacije i olakšati organizaciju istih, dok će zaposlenicima omogućiti brži i lakši način rada.
 
-![image](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/cd90cca9-856f-42ee-8b6d-2c8ee4b56d50)
+[![image](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/93d6f2a8-23a0-4c12-b9aa-c980bc9b6c67)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/93d6f2a8-23a0-4c12-b9aa-c980bc9b6c67)
 Tablica 2. Cijena reciklabilnih materijala
+
 ### 1.3.Definicije, akronimi i skraćenice
 * Materijal - U kontekstu recikliranja, materijalima se smatraju specifične tvari koje su sposobne proći kroz proces recikliranja radi ponovne upotrebe ili pretvorbe u nove proizvode, pod njih se uključuju, ali nisu ograničeni na, papir, plastiku, staklo i metal.
 * Kritično stanje - postotak kapaciteta skladišta.
@@ -214,19 +214,30 @@ Nisu definirani nikakvi dodatni nefunkcionalni zahtjevi
 
 # 5. SKICA ZASLONA
 ### 5.1.Skica zaslona za Prijavu radnika u sustav 
-[![Prijavu radnika u sustav](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/010b5b30-cd39-4cc1-acc5-73893db62e0d)](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/010b5b30-cd39-4cc1-acc5-73893db62e0d)
+[![Prijavu radnika u sustav](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/7b1f3b93-4c78-44c6-8d12-359589577e54)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/7b1f3b93-4c78-44c6-8d12-359589577e54)
 
 ### 5.2.Skica zaslona za Upis u skladište 
-[![Upis u skladište](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/6231587c-672f-477f-97a1-726076d069b4)](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/6231587c-672f-477f-97a1-726076d069b4)
+[![Upis u skladište](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/9cea385a-339d-45e1-ba1a-d13bd33069e5)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/9cea385a-339d-45e1-ba1a-d13bd33069e5)
 
 ### 5.3.Skica zaslona za Provjeru i ažuriranje cijena reciklabilnih materijala
-[![Provjeru i ažuriranje cijena reciklabilnih materijala](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/fda01d09-9e1a-48aa-820e-3274e9a9a8ab)](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/fda01d09-9e1a-48aa-820e-3274e9a9a8ab)
+[![Provjeru i ažuriranje cijena reciklabilnih materijala](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/f93298f5-23f3-4b1d-ac15-40bf82ac5744)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/f93298f5-23f3-4b1d-ac15-40bf82ac5744)
 
 ### 5.4.Skica zaslona za Provjera i ažuriranje kritičnog stanja zaliha u odnosu na kapacitet skladišta
-[![Provjera i ažuriranje kritičnog stanja zaliha u odnosu na kapacitet skladišta](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/428b81eb-f3fd-4fe1-9205-7f7f68800145)](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/428b81eb-f3fd-4fe1-9205-7f7f68800145)
+[![Provjera i ažuriranje kritičnog stanja zaliha u odnosu na kapacitet skladišta](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/4271d39e-182c-490b-8578-a89f72cb950a)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/4271d39e-182c-490b-8578-a89f72cb950a)
 
 ### 5.5.Skica zaslona za Provjera dostupnosti i rezervacija 
-[![Provjera dostupnosti i rezervacija](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/204364c1-4de9-4d31-a7a0-739f1ff884f3)](https://github.com/foivz/pi2024-zadace-lukcija/assets/162326277/204364c1-4de9-4d31-a7a0-739f1ff884f3)
+[![Provjera dostupnosti i rezervacija](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/094c2191-8e4f-4d7a-b0b2-4cf98cd87db6)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/094c2191-8e4f-4d7a-b0b2-4cf98cd87db6)
+
+### 5.6.Skica zaslona za Ispis izvještaja  
+[![Ispis izvještaja](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/bb402fbc-1d55-46d6-9906-6b00712392fa)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/bb402fbc-1d55-46d6-9906-6b00712392fa)
+
+### 5.7.Skica zaslona za Proces recikliranja
+[![Proces recikliranja](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/11beed58-ee11-485d-b610-77768f83c5fd)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/11beed58-ee11-485d-b610-77768f83c5fd)
+
+### 5.8.Skica zaslona za Kupljeni materijali
+[![Kupljeni materijali](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/97e7127e-59c6-40b8-b364-043223c13502)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/97e7127e-59c6-40b8-b364-043223c13502)
+
+### 5.9.Skica zaslona za Glavno sučelje
+[![Glavno sučelje](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/5ba6eeb5-1152-49a6-aedf-ef7120895ad3)](https://github.com/foivz/pi2024-zadace-lluk22-1/assets/164690628/5ba6eeb5-1152-49a6-aedf-ef7120895ad3)
 
 
-Welcome to the lluk22 wiki!
